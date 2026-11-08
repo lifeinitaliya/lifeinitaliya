@@ -35,7 +35,7 @@ const publishes = [
   { icon: Building2, name: "Cities", text: "First-visit guides to Rome, Florence, Venice, Milan, Naples, Bologna, Palermo, Turin and Verona." },
   { icon: Plane, name: "Trips", text: "Weekend and regional trips, such as Lake Como and the Dolomites." },
   { icon: UtensilsCrossed, name: "Food & drink", text: "Italian and Sicilian food traditions, coffee, desserts and regional wines." },
-  { icon: Languages, name: "Italian edition", text: "Articles written separately for Italian readers at /it, not machine translations." },
+  { icon: Languages, name: "Italian edition", text: "Italian editions of our articles at /it, translated and adapted from the English versions for Italian readers." },
 ];
 
 const approach = [
@@ -81,18 +81,23 @@ export default function AboutPage() {
             </p>
             <p>
               We write for international visitors, for Italian readers through our Italian
-              edition, and for anyone curious about the country. We would rather publish a smaller
-              number of thorough, well-sourced articles than many thin ones, so the site grows
-              slowly and each article is revisited as information changes.
+              edition, and for anyone curious about the country. Life in Italia launched on 29
+              September 2026 with its first set of guides in English and Italian, and we have added
+              articles since then. We aim for thorough, sourced articles rather than many short
+              ones, and we revisit articles when we learn that information has changed.
             </p>
             <p>
-              Our contributors include <strong>Carlos</strong>, a professional driver based in
+              Life in Italia is owned by <strong>Carlos</strong>, a professional driver based in
               Italy who travels regularly across Italian cities, airports and regional destinations.
-              His practical experience on Italian roads informs the transport and getting-around
-              sections of the site.
+              He provides the information our articles are based on and reviews every article
+              before it is published. He also writes some guides himself, such as our guides to
+              airport transfers and driving in Italy.
             </p>
             <p>
-              Articles are researched and written by the Life in Italia editorial team. We are not
+              Most articles are written by our editorial team from the information Carlos provides
+              and from published sources, which each article lists. As our Editorial Policy
+              explains, we use AI-assisted tools during research, drafting and editing. Articles
+              don&apos;t describe the writers&apos; own visits unless they say so. We are not
               affiliated with any tourism board, transport operator or business, and we don&apos;t
               claim first-hand experiences or professional credentials we don&apos;t have.
             </p>
@@ -160,9 +165,9 @@ export default function AboutPage() {
               A Life in Italia editorial score.
             </h2>
             <p className="mt-5 text-[17px] leading-relaxed text-ink-muted">
-              Guide Rank is an internal indicator our editors use to assess how useful, clear,
-              well researched and up to date a guide is. It helps readers see at a glance how
-              complete we consider a guide to be.
+              Guide Rank is a score our editors assign to each guide, based on their own judgement
+              of how useful, clear, well researched and up to date it is. There is no formula behind
+              the number and it has not been checked by anyone outside Life in Italia.
             </p>
             <GuideRank score={94} variant="stacked" tone="dark" showAttribution className="mt-10 w-full max-w-[240px]" />
           </div>
@@ -170,7 +175,7 @@ export default function AboutPage() {
             <div className="rounded-xl border border-ink-border bg-white/[0.03] p-6">
               <h3 className="font-semibold text-white">Guide Rank is</h3>
               <ul className="mt-4 space-y-3 text-[15px] text-ink-muted">
-                {["A Life in Italia editorial score", "Based on usefulness, clarity, research and freshness", "Reviewed when a guide is updated"].map((item) => (
+                {["A Life in Italia editorial score", "Based on usefulness, clarity, research and freshness", "Our editors' own judgement"].map((item) => (
                   <li key={item} className="flex gap-3">
                     <Check aria-hidden className="mt-0.5 size-4 shrink-0 text-[#8ea6f3]" />
                     {item}
@@ -181,7 +186,7 @@ export default function AboutPage() {
             <div className="rounded-xl border border-ink-border bg-white/[0.03] p-6">
               <h3 className="font-semibold text-white">Guide Rank is not</h3>
               <ul className="mt-4 space-y-3 text-[15px] text-ink-muted">
-                {["A Google or search-engine ranking", "An official industry score", "A guarantee of quality"].map((item) => (
+                {["A Google or search-engine ranking", "An independent or audited score", "A guarantee of quality"].map((item) => (
                   <li key={item} className="flex gap-3">
                     <X aria-hidden className="mt-0.5 size-4 shrink-0 text-ink-muted" />
                     {item}

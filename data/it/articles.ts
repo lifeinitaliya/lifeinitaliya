@@ -1,8 +1,9 @@
 import type { Article, ImageCredit } from "@/lib/types";
 
-// Italian editions of the cornerstone guides. They are rewritten for Italian
-// readers rather than translated line by line; facts match the English
-// versions and were re-checked when these editions were published.
+// Italian editions of the English articles. Most are translated and adapted
+// from the English version section by section; facts match the English
+// versions. Launch-day editions are dated 2026-09-29, the day the domain was
+// registered, because nothing could be live on lifeinitaliya.com before then.
 
 const unsplash = (name: string, username: string): ImageCredit => ({
   name,
@@ -35,9 +36,9 @@ export const itArticles: Article[] = [
     regionSlugs: ["lazio", "tuscany", "veneto", "campania", "lombardy"],
     guideRank: 94,
     readingTimeMinutes: 24,
-    // Genuine publication date of the Italian edition.
-    publishedAt: "2026-09-26",
-    updatedAt: "2026-09-26",
+    // Dated 2026-09-29: launch day, the earliest date anything was live on lifeinitaliya.com (domain registered that day).
+    publishedAt: "2026-09-29",
+    updatedAt: "2026-09-29",
     image: {
       src: "/images/guides/complete-italy-travel-guide/florence-cathedral-dome-rooftops.webp",
       alt: "I tetti di Firenze e la cupola di Santa Maria del Fiore, con le colline sullo sfondo",
@@ -63,8 +64,8 @@ export const itArticles: Article[] = [
     regionSlugs: [],
     guideRank: 93,
     readingTimeMinutes: 19,
-    publishedAt: "2026-09-26",
-    updatedAt: "2026-09-26",
+    publishedAt: "2026-09-29",
+    updatedAt: "2026-09-29",
     image: {
       src: "/images/guides/italy-by-train/frecciarossa-high-speed-train-roma-termini.webp",
       alt: "Un Frecciarossa fermo al binario nella stazione di Roma Termini",
@@ -90,8 +91,8 @@ export const itArticles: Article[] = [
     regionSlugs: [],
     guideRank: 92,
     readingTimeMinutes: 30,
-    publishedAt: "2026-09-26",
-    updatedAt: "2026-09-26",
+    publishedAt: "2026-09-29",
+    updatedAt: "2026-09-29",
     image: {
       src: "/images/guides/driving-in-italy/val-dorcia-winding-road-cypresses.webp",
       alt: "Una strada tortuosa bordata di cipressi tra le colline verdi vicino a San Quirico d'Orcia, in Toscana",
@@ -117,8 +118,8 @@ export const itArticles: Article[] = [
     regionSlugs: [],
     guideRank: 91,
     readingTimeMinutes: 28,
-    publishedAt: "2026-09-26",
-    updatedAt: "2026-09-26",
+    publishedAt: "2026-09-29",
+    updatedAt: "2026-09-29",
     image: {
       src: "/images/guides/best-time-to-visit-italy/montepulciano-vineyards-autumn.webp",
       alt: "Filari di vigneti con i colori dell'autunno sotto Montepulciano, in Toscana",
@@ -143,8 +144,8 @@ export const itArticles: Article[] = [
     topicSlugs: ["itineraries", "art"],
     regionSlugs: ["tuscany"],
     readingTimeMinutes: 24,
-    publishedAt: "2026-09-26",
-    updatedAt: "2026-09-26",
+    publishedAt: "2026-09-29",
+    updatedAt: "2026-09-29",
     image: {
       src: "/images/cities/florence-for-first-timers/florence-skyline-piazzale-michelangelo.webp",
       alt: "Veduta di Firenze da Piazzale Michelangelo, con l'Arno, la cupola del Duomo e le colline sullo sfondo",
@@ -169,8 +170,8 @@ export const itArticles: Article[] = [
     topicSlugs: ["weekend-trips", "mountains-and-lakes"],
     regionSlugs: ["lombardy"],
     readingTimeMinutes: 17,
-    publishedAt: "2026-09-26",
-    updatedAt: "2026-09-26",
+    publishedAt: "2026-09-29",
+    updatedAt: "2026-09-29",
     image: {
       src: "/images/travel/lake-como-weekend/bellagio-lake-como-aerial.webp",
       alt: "Veduta aerea di Bellagio sul promontorio dove si incontrano i rami del Lago di Como, al tramonto",
@@ -195,8 +196,8 @@ export const itArticles: Article[] = [
     topicSlugs: ["itineraries"],
     regionSlugs: ["campania"],
     readingTimeMinutes: 18,
-    publishedAt: "2026-09-27",
-    updatedAt: "2026-09-27",
+    publishedAt: "2026-09-29",
+    updatedAt: "2026-09-29",
     image: {
       src: "/images/cities/naples-first-visit/naples-bay-vesuvius.webp",
       alt: "Napoli e il suo golfo visti dalla collina, con il Vesuvio sull'altra sponda",
@@ -221,8 +222,8 @@ export const itArticles: Article[] = [
     topicSlugs: ["itineraries"],
     regionSlugs: ["lombardy"],
     readingTimeMinutes: 19,
-    publishedAt: "2026-09-27",
-    updatedAt: "2026-09-27",
+    publishedAt: "2026-09-29",
+    updatedAt: "2026-09-29",
     image: {
       src: "/images/cities/milan-beyond-the-duomo/milan-rooftops-porta-nuova-skyline.webp",
       alt: "I tetti di Milano con le torri di Porta Nuova sullo skyline",
@@ -247,8 +248,8 @@ export const itArticles: Article[] = [
     topicSlugs: ["itineraries"],
     regionSlugs: ["veneto"],
     readingTimeMinutes: 24,
-    publishedAt: "2026-09-27",
-    updatedAt: "2026-09-27",
+    publishedAt: "2026-09-29",
+    updatedAt: "2026-09-29",
     image: {
       src: "/images/cities/venice-quieter-neighbourhoods/venice-grand-canal-salute-accademia.webp",
       alt: "Il Canal Grande visto dal ponte dell'Accademia al tramonto, con le cupole della Salute sullo sfondo",
@@ -273,8 +274,8 @@ export const itArticles: Article[] = [
     topicSlugs: ["weekend-trips", "itineraries"],
     regionSlugs: ["emilia-romagna"],
     readingTimeMinutes: 20,
-    publishedAt: "2026-09-27",
-    updatedAt: "2026-09-27",
+    publishedAt: "2026-09-29",
+    updatedAt: "2026-09-29",
     image: {
       src: "/images/cities/bologna-in-two-days/bologna-rooftops-towers-blue-hour.webp",
       alt: "I tetti rossi e ocra di Bologna visti dalla collina al crepuscolo, con l'alta Torre degli Asinelli, cupole e campanili sopra la città",
@@ -299,8 +300,8 @@ export const itArticles: Article[] = [
     topicSlugs: ["markets", "architecture", "itineraries"],
     regionSlugs: ["sicily"],
     readingTimeMinutes: 23,
-    publishedAt: "2026-09-27",
-    updatedAt: "2026-09-27",
+    publishedAt: "2026-09-29",
+    updatedAt: "2026-09-29",
     image: {
       src: "/images/cities/palermo-markets-monuments/palermo-rooftops-domes-mountains.webp",
       alt: "La cupola e le torri gotiche della Cattedrale di Palermo sopra i tetti della città, con le montagne sullo sfondo",
@@ -325,8 +326,8 @@ export const itArticles: Article[] = [
     topicSlugs: ["itineraries"],
     regionSlugs: ["piedmont"],
     readingTimeMinutes: 19,
-    publishedAt: "2026-09-27",
-    updatedAt: "2026-09-27",
+    publishedAt: "2026-09-29",
+    updatedAt: "2026-09-29",
     image: {
       src: "/images/cities/turin-first-visit/turin-skyline-mole-alps.webp",
       alt: "I tetti di Torino al tramonto con l'alta guglia della Mole Antonelliana e le Alpi innevate all'orizzonte",
@@ -351,8 +352,8 @@ export const itArticles: Article[] = [
     topicSlugs: ["itineraries"],
     regionSlugs: ["veneto"],
     readingTimeMinutes: 19,
-    publishedAt: "2026-09-27",
-    updatedAt: "2026-09-27",
+    publishedAt: "2026-09-29",
+    updatedAt: "2026-09-29",
     image: {
       src: "/images/cities/verona-first-visit/verona-ponte-pietra-adige.webp",
       alt: "Ponte Pietra, ponte ad arcate in pietra e mattoni sull'Adige impetuoso a Verona, con case color pastello e tetti rossi sullo sfondo",
@@ -378,8 +379,8 @@ export const itArticles: Article[] = [
     regionSlugs: ["lazio"],
     guideRank: 90,
     readingTimeMinutes: 15,
-    publishedAt: "2026-09-27",
-    updatedAt: "2026-09-27",
+    publishedAt: "2026-09-29",
+    updatedAt: "2026-09-29",
     image: {
       src: "/images/guides/rome-in-three-days/rome-rooftops-domes.webp",
       alt: "Tetti, cupole e campanili di Roma sotto il cielo azzurro, con il Vittoriano bianco a sinistra e le colline all'orizzonte",
@@ -405,8 +406,8 @@ export const itArticles: Article[] = [
     regionSlugs: [],
     guideRank: 90,
     readingTimeMinutes: 21,
-    publishedAt: "2026-09-27",
-    updatedAt: "2026-09-27",
+    publishedAt: "2026-09-29",
+    updatedAt: "2026-09-29",
     image: {
       src: "/images/guides/complete-italy-travel-guide/rome-cafe-tables-street.webp",
       alt: "Tavoli di un ristorante all'aperto accanto a un edificio in una via di Roma",
@@ -432,8 +433,8 @@ export const itArticles: Article[] = [
     regionSlugs: [],
     guideRank: 89,
     readingTimeMinutes: 16,
-    publishedAt: "2026-09-27",
-    updatedAt: "2026-09-27",
+    publishedAt: "2026-09-29",
+    updatedAt: "2026-09-29",
     image: {
       src: "/images/guides/italy-travel-planning-checklist/traveller-resting-rome-sunset.webp",
       alt: "Una viaggiatrice con le sue borse seduta vicino al Vittoriano a Roma al tramonto, con le bandiere italiane sullo sfondo",
@@ -459,8 +460,8 @@ export const itArticles: Article[] = [
     regionSlugs: ["trentino-alto-adige", "veneto"],
     guideRank: 89,
     readingTimeMinutes: 22,
-    publishedAt: "2026-09-28",
-    updatedAt: "2026-09-28",
+    publishedAt: "2026-09-29",
+    updatedAt: "2026-09-29",
     image: {
       src: "/images/guides/visiting-the-dolomites/seceda-ridge-ortisei.webp",
       alt: "Escursionisti su un sentiero tra ripidi prati verdi verso la cresta frastagliata del Seceda, sopra Ortisei",
@@ -486,8 +487,8 @@ export const itArticles: Article[] = [
     regionSlugs: ["lazio", "lombardy", "veneto", "campania"],
     guideRank: 88,
     readingTimeMinutes: 22,
-    publishedAt: "2026-09-28",
-    updatedAt: "2026-09-28",
+    publishedAt: "2026-09-29",
+    updatedAt: "2026-09-29",
     image: {
       src: "/images/guides/italy-airport-transfers/rome-taxis-rank.webp",
       alt: "Taxi bianchi con insegna sul tetto in fila in una strada del centro di Roma",
@@ -513,8 +514,8 @@ export const itArticles: Article[] = [
     regionSlugs: [],
     guideRank: 87,
     readingTimeMinutes: 19,
-    publishedAt: "2026-09-28",
-    updatedAt: "2026-09-28",
+    publishedAt: "2026-09-29",
+    updatedAt: "2026-09-29",
     image: {
       src: "/images/guides/getting-between-italian-cities/train-window-alps-turin.webp",
       alt: "Le Alpi innevate oltre i campi verdi della pianura, viste dal finestrino di un treno vicino a Torino",
@@ -539,8 +540,8 @@ export const itArticles: Article[] = [
     topicSlugs: ["ferries", "coast-and-islands"],
     regionSlugs: ["sicily", "sardinia", "campania"],
     readingTimeMinutes: 18,
-    publishedAt: "2026-09-28",
-    updatedAt: "2026-09-28",
+    publishedAt: "2026-09-29",
+    updatedAt: "2026-09-29",
     image: {
       src: "/images/guides/ferries-in-italy/positano-ferry-pier.webp",
       alt: "Un traghetto passeggeri bianco ormeggiato al pontile sotto le case in collina di Positano, in Costiera Amalfitana",
@@ -565,8 +566,8 @@ export const itArticles: Article[] = [
     topicSlugs: ["regional-cuisine"],
     regionSlugs: [],
     readingTimeMinutes: 18,
-    publishedAt: "2026-09-28",
-    updatedAt: "2026-09-28",
+    publishedAt: "2026-09-29",
+    updatedAt: "2026-09-29",
     image: {
       src: "/images/food/italian-food-traditions/florence-mercato-centrale-stall.webp",
       alt: "Prosciutti, salami e forme di formaggio appesi sopra un bancone affollato del Mercato Centrale di Firenze",
@@ -591,8 +592,8 @@ export const itArticles: Article[] = [
     topicSlugs: ["regional-cuisine"],
     regionSlugs: ["sicily"],
     readingTimeMinutes: 18,
-    publishedAt: "2026-09-28",
-    updatedAt: "2026-09-28",
+    publishedAt: "2026-09-29",
+    updatedAt: "2026-09-29",
     image: {
       src: "/images/food/sicily-food-traditions/erice-pastry-counter.webp",
       alt: "Il bancone di una pasticceria di Erice con cassatine glassate di verde, un cannolo spolverato di zucchero e vassoi di paste di mandorla",
@@ -871,8 +872,8 @@ export const itArticles: Article[] = [
     topicSlugs: ["coffee"],
     regionSlugs: [],
     readingTimeMinutes: 17,
-    publishedAt: "2026-09-28",
-    updatedAt: "2026-09-28",
+    publishedAt: "2026-09-29",
+    updatedAt: "2026-09-29",
     image: {
       src: "/images/food/italian-coffee-culture/rome-espresso-outdoor-table.webp",
       alt: "Un uomo con occhiali e barba, in giacca di pelle color cuoio, beve un espresso al tavolino all'aperto di un bar di Roma",

@@ -38,8 +38,8 @@ const allArticles: Article[] = [
     excerpt: "How Italy's rail network works, which trains to choose, how tickets work and what first-time travellers should know.",
     category: "transport", authorSlug: "editorial-team", topicSlugs: ["trains", "travel-tips"], regionSlugs: [],
     guideRank: 93, readingTimeMinutes: 20,
-    // Genuine publication date of this version of the guide.
-    publishedAt: "2026-09-26", updatedAt: "2026-09-26",
+    // Launch-day article: first live on lifeinitaliya.com on 2026-09-29, the day the domain was registered.
+    publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: {
       src: "/images/guides/italy-by-train/frecciarossa-high-speed-train-roma-termini.webp",
       alt: "A red Frecciarossa high-speed train at a platform in Roma Termini station",
@@ -77,7 +77,7 @@ const allArticles: Article[] = [
     guideRank: 90, readingTimeMinutes: 19,
     // First published 10 March 2026 as a short overview; rebuilt as the full
     // budget guide on 27 September 2026 at the same URL.
-    publishedAt: "2026-03-10", updatedAt: "2026-09-27",
+    publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: {
       src: "/images/guides/complete-italy-travel-guide/rome-cafe-tables-street.webp",
       alt: "Outdoor restaurant tables set up beside a building on a street in Rome",
@@ -113,7 +113,7 @@ const allArticles: Article[] = [
       "From city breaks and coastal escapes to mountain trips and food-focused journeys, find the season that fits your Italy itinerary.",
     category: "travel", authorSlug: "editorial-team", topicSlugs: ["travel-tips"], regionSlugs: [],
     guideRank: 91, readingTimeMinutes: 27,
-    publishedAt: "2026-09-26", updatedAt: "2026-09-26",
+    publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: {
       src: "/images/guides/best-time-to-visit-italy/montepulciano-vineyards-autumn.webp",
       alt: "Rows of vineyards in autumn colours below Montepulciano in Tuscany",
@@ -148,7 +148,7 @@ const allArticles: Article[] = [
     excerpt:
       "Taxis, fixed fares, private transfers, trains and buses: how to choose the right way out of Italy's main airports, and what to check before you book.",
     category: "transport", authorSlug: "carlos", topicSlugs: ["airports"], regionSlugs: ["lazio", "lombardy", "veneto", "campania"],
-    guideRank: 88, readingTimeMinutes: 21, publishedAt: "2026-05-06", updatedAt: "2026-09-28",
+    guideRank: 88, readingTimeMinutes: 21, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: {
       src: "/images/guides/italy-airport-transfers/rome-taxis-rank.webp",
       alt: "White licensed taxis with roof signs waiting in a line on a street in central Rome",
@@ -188,8 +188,8 @@ const allArticles: Article[] = [
     regionSlugs: [],
     guideRank: 92,
     readingTimeMinutes: 30,
-    publishedAt: "2026-09-26",
-    updatedAt: "2026-09-26",
+    publishedAt: "2026-09-29",
+    updatedAt: "2026-09-29",
     image: {
       src: "/images/guides/driving-in-italy/val-dorcia-winding-road-cypresses.webp",
       alt: "A winding road lined with cypress trees crossing rolling green hills near San Quirico d'Orcia in Tuscany",
@@ -227,7 +227,7 @@ const allArticles: Article[] = [
     guideRank: 89, readingTimeMinutes: 15,
     // First published 22 January 2026 as a short checklist; rebuilt as the full
     // planning guide on 27 September 2026 at the same URL.
-    publishedAt: "2026-01-22", updatedAt: "2026-09-27",
+    publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: {
       src: "/images/guides/italy-travel-planning-checklist/traveller-resting-rome-sunset.webp",
       alt: "A traveller with her bags sitting near the Vittoriano monument in Rome at sunset, with Italian flags flying above",
@@ -262,7 +262,7 @@ const allArticles: Article[] = [
     excerpt:
       "Trains, buses, flights, cars and ferries: how to choose the right way between Italian cities, with official journey times and a door-to-door way to compare.",
     category: "transport", authorSlug: "editorial-team", topicSlugs: ["trains", "itineraries"], regionSlugs: [],
-    guideRank: 87, readingTimeMinutes: 18, publishedAt: "2026-06-11", updatedAt: "2026-09-28",
+    guideRank: 87, readingTimeMinutes: 18, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: {
       src: "/images/guides/getting-between-italian-cities/train-window-alps-turin.webp",
       alt: "Snow-capped Alps beyond flat green fields seen through a train window near Turin",
@@ -296,8 +296,8 @@ const allArticles: Article[] = [
     excerpt: "How many days you need, which places to combine, when to go, what it costs and how to get around — a step-by-step framework for planning a first trip to Italy.",
     category: "travel", authorSlug: "editorial-team", topicSlugs: ["itineraries", "travel-tips", "trains"], regionSlugs: ["lazio", "tuscany", "veneto", "campania", "lombardy"],
     guideRank: 94, readingTimeMinutes: 22,
-    // Genuine publication date of this version of the guide.
-    publishedAt: "2026-09-25", updatedAt: "2026-09-25",
+    // Launch-day article: first live on lifeinitaliya.com on 2026-09-29, the day the domain was registered.
+    publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: {
       src: "/images/guides/complete-italy-travel-guide/florence-cathedral-dome-rooftops.webp",
       alt: "Florence's rooftops and the dome of Santa Maria del Fiore cathedral, with hills behind the city",
@@ -335,7 +335,7 @@ const allArticles: Article[] = [
     guideRank: 90, readingTimeMinutes: 16,
     // First published 18 May 2026 as a short itinerary; rebuilt as the full
     // first-visit guide on 27 September 2026 at the same URL.
-    publishedAt: "2026-05-18", updatedAt: "2026-09-27",
+    publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: {
       src: "/images/guides/rome-in-three-days/rome-rooftops-domes.webp",
       alt: "Rome's rooftops, church domes and bell towers under a blue sky, with the white Vittoriano monument on the left and hills on the horizon",
@@ -367,7 +367,7 @@ const allArticles: Article[] = [
     excerpt:
       "How the Dolomites fit together, which valley to base yourself in, when to go and how to get around — with or without a car, and with or without hiking.",
     category: "travel", authorSlug: "editorial-team", topicSlugs: ["mountains-and-lakes", "itineraries"], regionSlugs: ["trentino-alto-adige", "veneto"],
-    guideRank: 89, readingTimeMinutes: 22, publishedAt: "2026-07-08", updatedAt: "2026-09-28",
+    guideRank: 89, readingTimeMinutes: 22, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: {
       src: "/images/guides/visiting-the-dolomites/seceda-ridge-ortisei.webp",
       alt: "Walkers on a path across steep green slopes towards the jagged Seceda ridge above Ortisei in the Dolomites",
@@ -421,8 +421,8 @@ const allArticles: Article[] = [
       "Which town to stay in, how ferries and trains fit together, and what a realistic two- or three-day trip looks like — a practical plan for a first visit to Lake Como.",
     authorSlug: "editorial-team", topicSlugs: ["weekend-trips", "mountains-and-lakes"], regionSlugs: ["lombardy"],
     readingTimeMinutes: 17,
-    // Genuine publication date of this version of the guide.
-    publishedAt: "2026-09-26", updatedAt: "2026-09-26",
+    // Launch-day article: first live on lifeinitaliya.com on 2026-09-29, the day the domain was registered.
+    publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: {
       src: "/images/travel/lake-como-weekend/bellagio-lake-como-aerial.webp",
       alt: "Aerial view of Bellagio on its promontory where the branches of Lake Como meet, at sunset",
@@ -485,7 +485,7 @@ const allArticles: Article[] = [
     readingTimeMinutes: 24,
     // First published 8 September 2026 as "Venice Beyond San Marco"; rebuilt
     // as the full first-time guide on 27 September 2026 at the same URL.
-    publishedAt: "2026-09-08", updatedAt: "2026-09-27",
+    publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: {
       src: "/images/cities/venice-quieter-neighbourhoods/venice-grand-canal-salute-accademia.webp",
       alt: "The Grand Canal seen from the Accademia Bridge at dusk, with the domes of Santa Maria della Salute at the end",
@@ -520,7 +520,7 @@ const allArticles: Article[] = [
     readingTimeMinutes: 20,
     // First published 26 August 2026 as a short itinerary; rebuilt as the
     // full first-visit guide on 27 September 2026 at the same URL.
-    publishedAt: "2026-08-26", updatedAt: "2026-09-27",
+    publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: {
       src: "/images/cities/bologna-in-two-days/bologna-rooftops-towers-blue-hour.webp",
       alt: "Bologna's red and ochre rooftops seen from the hills at dusk, with the tall Asinelli tower, church domes and bell towers rising above the city",
@@ -554,8 +554,8 @@ const allArticles: Article[] = [
       "How long to stay, what to see first, where to base yourself and how to reach Pompeii — a practical plan for a first visit to Naples.",
     authorSlug: "editorial-team", topicSlugs: ["itineraries"], regionSlugs: ["campania"],
     readingTimeMinutes: 19,
-    // Genuine publication date of this version of the guide.
-    publishedAt: "2026-09-27", updatedAt: "2026-09-27",
+    // Launch-day article: first live on lifeinitaliya.com on 2026-09-29, the day the domain was registered.
+    publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: {
       src: "/images/cities/naples-first-visit/naples-bay-vesuvius.webp",
       alt: "Naples and its bay seen from the hills, with Mount Vesuvius across the water",
@@ -590,8 +590,8 @@ const allArticles: Article[] = [
       "How long to stay, how to book the Last Supper, which neighbourhoods to explore and how to add Lake Como — a practical plan for Milan.",
     authorSlug: "editorial-team", topicSlugs: ["itineraries"], regionSlugs: ["lombardy"],
     readingTimeMinutes: 18,
-    // Genuine publication date of this version of the guide.
-    publishedAt: "2026-09-27", updatedAt: "2026-09-27",
+    // Launch-day article: first live on lifeinitaliya.com on 2026-09-29, the day the domain was registered.
+    publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: {
       src: "/images/cities/milan-beyond-the-duomo/milan-rooftops-porta-nuova-skyline.webp",
       alt: "Milan's rooftops with the towers of Porta Nuova on the skyline",
@@ -624,8 +624,8 @@ const allArticles: Article[] = [
       "How many days to spend, what to see first, which museums to book, where to stay and how to get around — a practical plan for a first visit to Florence.",
     authorSlug: "editorial-team", topicSlugs: ["itineraries", "art"], regionSlugs: ["tuscany"],
     readingTimeMinutes: 23,
-    // Genuine publication date of this version of the guide.
-    publishedAt: "2026-09-26", updatedAt: "2026-09-26",
+    // Launch-day article: first live on lifeinitaliya.com on 2026-09-29, the day the domain was registered.
+    publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: {
       src: "/images/cities/florence-for-first-timers/florence-skyline-piazzale-michelangelo.webp",
       alt: "View over Florence from Piazzale Michelangelo, with the Arno, the cathedral dome and the hills beyond",
@@ -660,7 +660,7 @@ const allArticles: Article[] = [
     readingTimeMinutes: 23,
     // First published 9 July 2026 as a short markets-and-monuments piece;
     // rebuilt as the full first-time guide on 27 September 2026 at the same URL.
-    publishedAt: "2026-07-09", updatedAt: "2026-09-27",
+    publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: {
       src: "/images/cities/palermo-markets-monuments/palermo-rooftops-domes-mountains.webp",
       alt: "The dome and Gothic towers of Palermo Cathedral rising above the city's rooftops, with mountains behind",
@@ -696,8 +696,8 @@ const allArticles: Article[] = [
       "How long to stay, which museums to book, what to eat and drink and how to add Piedmont — a practical first-time guide to Turin.",
     authorSlug: "editorial-team", topicSlugs: ["itineraries"], regionSlugs: ["piedmont"],
     readingTimeMinutes: 19,
-    // Genuine publication date of this guide.
-    publishedAt: "2026-09-27", updatedAt: "2026-09-27",
+    // Launch-day article: first live on lifeinitaliya.com on 2026-09-29, the day the domain was registered.
+    publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: {
       src: "/images/cities/turin-first-visit/turin-skyline-mole-alps.webp",
       alt: "Turin's rooftops at sunset with the tall spire of the Mole Antonelliana and the snow-capped Alps on the horizon",
@@ -732,8 +732,8 @@ const allArticles: Article[] = [
       "How long to stay, what to see beyond Juliet's balcony, what to eat and drink and how to add Lake Garda — a practical first-time guide to Verona.",
     authorSlug: "editorial-team", topicSlugs: ["itineraries"], regionSlugs: ["veneto"],
     readingTimeMinutes: 19,
-    // Genuine publication date of this guide.
-    publishedAt: "2026-09-27", updatedAt: "2026-09-27",
+    // Launch-day article: first live on lifeinitaliya.com on 2026-09-29, the day the domain was registered.
+    publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: {
       src: "/images/cities/verona-first-visit/verona-ponte-pietra-adige.webp",
       alt: "The Ponte Pietra, a stone and brick arched bridge over the fast-flowing River Adige in Verona, with pastel houses and red roofs behind",
@@ -769,7 +769,7 @@ const allArticles: Article[] = [
     excerpt:
       "What to eat in Sicily and why it tastes the way it does — from Palermo's street food to Catania's fish market, Trapani's couscous and a granita breakfast.",
     authorSlug: "editorial-team", topicSlugs: ["regional-cuisine"], regionSlugs: ["sicily"],
-    readingTimeMinutes: 18, publishedAt: "2026-09-12", updatedAt: "2026-09-28",
+    readingTimeMinutes: 18, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: {
       src: "/images/food/sicily-food-traditions/erice-pastry-counter.webp",
       alt: "A pastry counter in Erice with green iced cassatine, a sugar-dusted cannolo and trays of almond biscuits",
@@ -802,7 +802,7 @@ const allArticles: Article[] = [
       "The four classic Roman pasta dishes explained: ingredients, technique, how carbonara, cacio e pepe, amatriciana and gricia differ, and what to know eating them in Rome.",
     excerpt: "Carbonara, cacio e pepe, amatriciana and gricia share a few ingredients — and a lot of opinions. Here's what actually sets them apart.",
     authorSlug: "editorial-team", topicSlugs: ["pasta", "regional-cuisine"], regionSlugs: ["lazio"],
-    readingTimeMinutes: 17, publishedAt: "2026-09-04", updatedAt: "2026-10-04",
+    readingTimeMinutes: 17, publishedAt: "2026-09-29", updatedAt: "2026-10-04",
     image: {
       src: "https://images.unsplash.com/photo-1755594461640-b800c6bafdfa?auto=format&fit=crop&w=1600&q=75",
       alt: "A bowl of spaghetti carbonara coated in a glossy egg and Pecorino sauce, with black pepper and crisp guanciale",
@@ -832,7 +832,7 @@ const allArticles: Article[] = [
     excerpt:
       "What Italians drink, how the bar works and why a small cup matters so much — from the counter espresso to the moka at home, Turin's bicerin and Trieste's own vocabulary.",
     authorSlug: "editorial-team", topicSlugs: ["coffee"], regionSlugs: [],
-    readingTimeMinutes: 18, publishedAt: "2026-08-22", updatedAt: "2026-09-28",
+    readingTimeMinutes: 18, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: {
       src: "/images/food/italian-coffee-culture/rome-espresso-outdoor-table.webp",
       alt: "A man with glasses and a beard in a tan leather jacket sipping an espresso at an outdoor café table in Rome",
@@ -868,7 +868,7 @@ const allArticles: Article[] = [
     excerpt:
       "Why Italy has many wine cultures rather than one — the regions, local grapes and denominations, how classifications work, and how to taste and order wine in Italy.",
     authorSlug: "editorial-team", topicSlugs: ["wine"], regionSlugs: ["piedmont", "tuscany", "veneto", "sicily", "campania", "sardinia"],
-    readingTimeMinutes: 19, publishedAt: "2026-08-08", updatedAt: "2026-09-29",
+    readingTimeMinutes: 19, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: {
       src: "/images/food/italian-regional-wines/serralunga-langhe.webp",
       alt: "The castle and village of Serralunga d'Alba on a ridge above rows of vineyards in the Langhe, with the Alps in the distance",
@@ -932,7 +932,7 @@ const allArticles: Article[] = [
     excerpt:
       "Why Italian sweets change from region to region — from Sicily's cannoli and Naples's sfogliatella to Siena's panforte, Turin's gianduiotti and Carnival fritters.",
     authorSlug: "editorial-team", topicSlugs: ["desserts", "regional-cuisine"], regionSlugs: ["sicily", "campania", "tuscany", "piedmont", "veneto", "sardinia"],
-    readingTimeMinutes: 19, publishedAt: "2026-07-20", updatedAt: "2026-09-29",
+    readingTimeMinutes: 19, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: {
       src: "/images/food/traditional-italian-desserts/venice-pastry-counter.webp",
       alt: "A pastry-shop counter in Venice with trays of puff-pastry sfogliatelle, cream-filled cannoli and nut brittle under yellow price signs",
@@ -967,7 +967,7 @@ const allArticles: Article[] = [
     excerpt:
       "Why Italian food changes from region to region and town to town — and how to read menus, markets, seasons and festivals as a visitor.",
     authorSlug: "editorial-team", topicSlugs: ["regional-cuisine"], regionSlugs: [],
-    readingTimeMinutes: 18, publishedAt: "2026-06-16", updatedAt: "2026-09-28",
+    readingTimeMinutes: 18, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: {
       src: "/images/food/italian-food-traditions/florence-mercato-centrale-stall.webp",
       alt: "Hams, salami and wheels of cheese hanging above a busy counter at Florence's Mercato Centrale",
@@ -1351,7 +1351,7 @@ const allArticles: Article[] = [
     excerpt:
       "Where ferries and boats are useful in Italy, how island crossings work, what happens at the port and how to plan around seasons and the weather.",
     authorSlug: "editorial-team", topicSlugs: ["ferries", "coast-and-islands"], regionSlugs: ["sicily", "sardinia", "campania"],
-    readingTimeMinutes: 17, publishedAt: "2026-07-16", updatedAt: "2026-09-28",
+    readingTimeMinutes: 17, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: {
       src: "/images/guides/ferries-in-italy/positano-ferry-pier.webp",
       alt: "A white passenger ferry moored at the pier below the hillside houses of Positano on the Amalfi Coast",

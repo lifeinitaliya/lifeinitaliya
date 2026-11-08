@@ -40,7 +40,7 @@ export const editorialPolicy: PolicyDocument = {
     {
       title: "How We Create Content",
       blocks: [
-        p("Each article starts from a specific reader question. We research it, write the answer in plain language and edit it for clarity and structure. English and Italian editions are written separately for their readers rather than translated line by line."),
+        p("Each article starts from a specific reader question. We research it, write the answer in plain language and edit it for clarity and structure. Italian editions are translated and adapted from the English articles for Italian readers, and cover the same facts."),
         list(["The most important information comes first.", "We avoid filler, rankings and unsupported superlatives.", "Where a topic depends on rules that change — such as transport, driving or opening arrangements — we say so, date the information and point readers to the official source."]),
       ],
     },
@@ -78,7 +78,7 @@ export const editorialPolicy: PolicyDocument = {
       title: "AI-Assisted Content",
       blocks: [
         p("Life in Italia uses digital tools, including AI-assisted tools, where appropriate during research, outlining, drafting, and editing. Published material is subject to human editorial review, with factual claims checked against relevant sources where possible."),
-        p("Published material is reviewed by the Life in Italia editorial team before publication."),
+        p("Every article is reviewed before publication by Carlos, who owns Life in Italia and provides the information our articles are based on."),
       ],
     },
   ],

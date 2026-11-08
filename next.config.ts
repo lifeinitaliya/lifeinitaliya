@@ -1,5 +1,27 @@
 import type { NextConfig } from "next";
 
+// Site-wide HTTP -> HTTPS. Cloudflare passes the visitor's scheme to the Worker
+// in X-Forwarded-Proto and CF-Visitor; either one being "http" triggers the
+// redirect (`has` items are ANDed, so each header gets its own rule). Values are
+// anchored so "https" can never match, which would loop. Rules only apply to the
+// production host, so local `next dev`/`next start` over plain HTTP is
+// unaffected. Path and query string are kept; the trailing-slash convention is
+// handled by Next before these rules run.
+type Redirect = Awaited<ReturnType<NonNullable<NextConfig["redirects"]>>>[number];
+type RouteHas = NonNullable<Redirect["has"]>[number];
+
+const productionHost: RouteHas = { type: "host", value: "(www\\.)?lifeinitaliya\\.com" };
+const httpSchemes: RouteHas[] = [
+  { type: "header", key: "x-forwarded-proto", value: "^http$" },
+  { type: "header", key: "cf-visitor", value: '.*"scheme":"http".*' },
+];
+const httpsRedirects: Redirect[] = httpSchemes.map((scheme) => ({
+  source: "/:path*",
+  has: [productionHost, scheme],
+  destination: "https://lifeinitaliya.com/:path*",
+  statusCode: 301,
+}));
+
 const nextConfig: NextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
@@ -13,6 +35,8 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Must come first so plain-HTTP requests are upgraded before any other redirect.
+      ...httpsRedirects,
       // Sections replaced the old category pages.
       { source: "/categories", destination: "/", permanent: true },
       { source: "/category/:slug", destination: "/:slug", permanent: true },

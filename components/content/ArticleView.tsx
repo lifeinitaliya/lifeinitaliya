@@ -111,6 +111,8 @@ export async function ArticleView({
                   </Link>
                 </p>
                 <p className="text-muted-foreground">{article.author.role}</p>
+                {/* Carlos owns the site: he supplies the information behind every
+                    team-written article and reviews each one before publication. */}
                 {article.author.slug === "editorial-team" && (
                   <>
                     <p className="text-muted-foreground">
