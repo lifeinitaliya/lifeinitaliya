@@ -4,8 +4,8 @@
 
 export const itAuthorCopy: Record<string, { name?: string; role: string; shortBio: string }> = {
   "carlos": {
-    role: "Collaboratore per i Viaggi in Italia e Autista",
-    shortBio: "Titolare di Life in Italia e autista professionista con base in Italia. Fornisce le informazioni su cui si basano i nostri articoli e li rivede tutti prima della pubblicazione.",
+    role: "Titolare e Autista Professionista",
+    shortBio: "Titolare di Life in Italia e autista professionista con base in Italia. I dettagli pratici delle nostre guide nascono dal suo lavoro su strada, e rivede ogni articolo prima della pubblicazione.",
   },
   "editorial-team": {
     name: "Redazione",

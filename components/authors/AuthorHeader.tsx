@@ -22,9 +22,14 @@ export function AuthorHeader({ author }: { author: AuthorWithCount }) {
             <h1 className="mt-2 font-display text-[clamp(40px,5.5vw,68px)] leading-[1] text-balance">
               {author.name}
             </h1>
-            <p className="mt-5 text-lg leading-relaxed text-muted-foreground">
-              {author.bio}
-            </p>
+            {author.bio.split("\n\n").map((para, i) => (
+              <p
+                key={i}
+                className="mt-5 text-lg leading-relaxed text-muted-foreground"
+              >
+                {para}
+              </p>
+            ))}
             <dl className="mt-8 grid gap-6 sm:grid-cols-[auto_1fr] sm:gap-x-10">
               <div>
                 <dt className="text-xs font-semibold tracking-[0.12em] text-muted-foreground uppercase">

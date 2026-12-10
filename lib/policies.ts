@@ -24,7 +24,7 @@ export interface PolicyDocument {
 const p = (text: string): ContentBlock => ({ type: "paragraph", text });
 const list = (items: string[]): ContentBlock => ({ type: "list", items });
 
-const LAST_UPDATED = "2026-11-02";
+const LAST_UPDATED = "2026-12-10";
 
 export const editorialPolicy: PolicyDocument = {
   path: routes.editorialPolicy,
@@ -143,7 +143,7 @@ export const privacyPolicy: PolicyDocument = {
     {
       title: "Cookies and Browser Storage",
       blocks: [
-        p("The site itself does not set cookies. Google AdSense, which we use to display advertising, sets cookies in your browser to serve and measure advertisements. For details, see [Google's Privacy & Terms](https://policies.google.com/privacy) and [How Google uses cookies](https://policies.google.com/technologies/cookies). You can manage or opt out of personalised advertising at [adssettings.google.com](https://adssettings.google.com/)."),
+        p("The site itself does not set cookies. We display advertising through Google AdSense, and as a result **third parties, including Google and its advertising partners, may place and read cookies in your browser, and may use web beacons or your IP address to collect information** when an ad is served on a page you view. They use this to serve and measure advertisements. For details, see [How Google uses data when you use our partners' sites or apps](https://policies.google.com/technologies/partner-sites), [Google's Privacy & Terms](https://policies.google.com/privacy) and [How Google uses cookies](https://policies.google.com/technologies/cookies). You can manage or opt out of personalised advertising at [adssettings.google.com](https://adssettings.google.com/)."),
         p(`Some guides — for example the [travel planning checklist](/guides/italy-travel-planning-checklist) — contain interactive checklists. When you tick an item, your browser's local storage remembers which items are ticked so that your progress is still there next time. This information stays on your device and is never sent to us. Our [Cookie Policy](${routes.cookiePolicy}) describes cookies and browser storage in detail.`),
       ],
     },
@@ -175,7 +175,7 @@ export const privacyPolicy: PolicyDocument = {
       blocks: [
         list([
           "**Our hosting provider** runs the servers that deliver the site and receives the technical request information described above. It acts on our behalf, to provide that service.",
-          "**Google AdSense** provides advertising on the site. When you view a page containing an ad, Google AdSense receives information about the page and may use cookies and browser data to serve relevant advertisements. See [Google's privacy policy](https://policies.google.com/privacy) and [personalised advertising settings](https://adssettings.google.com/).",
+          "**Google AdSense** provides advertising on the site. When you view a page containing an ad, Google AdSense receives information about the page and may use cookies, web beacons, your IP address and other browser data to serve relevant advertisements. See [How Google uses data when you use our partners' sites or apps](https://policies.google.com/technologies/partner-sites), [Google's privacy policy](https://policies.google.com/privacy) and [personalised advertising settings](https://adssettings.google.com/).",
           "**Resend** (Resend, Inc.) delivers contact-form messages to our inbox. It processes the message and the details you entered on our behalf; see its [privacy policy](https://resend.com/legal/privacy-policy).",
           "**Google** provides the Gmail inbox where messages sent through the form or by email are received and kept; see [Google's privacy policy](https://policies.google.com/privacy).",
           "**Nobody else.** We don't use analytics providers, and we don't sell or rent personal information.",
@@ -398,7 +398,7 @@ export const cookiePolicy: PolicyDocument = {
             [
               "Various cookies (e.g. IDE, _gcl_au, AID)",
               "Google (AdSense)",
-              "Serves and measures advertisements on the site. May personalise ads based on your browsing activity across sites. See Google's [cookie types](https://policies.google.com/technologies/cookies) for full details.",
+              "Serves and measures advertisements on the site. May personalise ads based on your browsing activity across sites. See [How Google uses data when you use our partners' sites or apps](https://policies.google.com/technologies/partner-sites) and Google's [cookie types](https://policies.google.com/technologies/cookies) for full details.",
               "Cookie (advertising)",
               "Varies by cookie; typically 1–13 months",
               "Set automatically when a page with an ad loads; you can opt out at [adssettings.google.com](https://adssettings.google.com/)",
