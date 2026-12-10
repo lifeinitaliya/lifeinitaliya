@@ -399,7 +399,7 @@ const allArticles: Article[] = [
     title: "The Amalfi Coast Without the Rush",
     excerpt: "How to plan a calmer visit to one of Italy's most famous coastlines — where to stay, when to go and how to get around without a car.",
     authorSlug: "editorial-team", topicSlugs: ["coast-and-islands", "itineraries"], regionSlugs: ["campania"],
-    readingTimeMinutes: 9, publishedAt: "2026-09-10", updatedAt: "2026-09-23",
+    readingTimeMinutes: 9, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: img("1609186796344-b9222f036f84", "Positano's houses stacked on the cliffs above the sea"),
   }),
   story({
@@ -407,7 +407,7 @@ const allArticles: Article[] = [
     title: "Val d'Orcia: A Slow Road Through Tuscany's Classic Landscape",
     excerpt: "Cypress-lined roads, hill towns and thermal springs in the valley south of Siena.",
     authorSlug: "editorial-team", topicSlugs: ["road-trips", "hidden-places"], regionSlugs: ["tuscany"],
-    readingTimeMinutes: 8, publishedAt: "2026-09-02", updatedAt: "2026-09-18",
+    readingTimeMinutes: 8, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: img("1652121650307-57ad2716432c", "Rolling green hills, a farmhouse and cypress trees in Val d'Orcia"),
   }),
   story({
@@ -451,7 +451,7 @@ const allArticles: Article[] = [
     title: "Trulli Country: Exploring Puglia's Itria Valley",
     excerpt: "Alberobello, Locorotondo and Ostuni — a gentle route through the whitewashed towns of southern Italy.",
     authorSlug: "editorial-team", topicSlugs: ["hidden-places", "road-trips"], regionSlugs: ["puglia"],
-    readingTimeMinutes: 8, publishedAt: "2026-08-05", updatedAt: "2026-09-09",
+    readingTimeMinutes: 8, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: img("1632226705528-14afa4dcdc0f", "Whitewashed trulli with conical stone roofs in Alberobello"),
   }),
   story({
@@ -459,7 +459,7 @@ const allArticles: Article[] = [
     title: "Sardinia's Coast: How to Choose Where to Stay",
     excerpt: "North, south, east or west — how Sardinia's coastlines differ and which suits your trip.",
     authorSlug: "editorial-team", topicSlugs: ["coast-and-islands"], regionSlugs: ["sardinia"],
-    readingTimeMinutes: 8, publishedAt: "2026-07-22", updatedAt: "2026-09-04",
+    readingTimeMinutes: 8, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: img("1698247186956-1a06d3c7fb6c", "A boat anchored in turquoise water off the Sardinian coast"),
   }),
   story({
@@ -467,7 +467,7 @@ const allArticles: Article[] = [
     title: "Matera: Visiting the City of the Sassi",
     excerpt: "How to explore Matera's ancient cave districts, and why an overnight stay is worth it.",
     authorSlug: "editorial-team", topicSlugs: ["hidden-places"], regionSlugs: ["basilicata"],
-    readingTimeMinutes: 6, publishedAt: "2026-07-15", updatedAt: "2026-08-28",
+    readingTimeMinutes: 6, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: img("1536781910396-bb64dbe103e4", "The stone houses of Matera's Sassi on a hillside"),
   }),
 
@@ -1061,7 +1061,7 @@ const allArticles: Article[] = [
     title: "Inside the Uffizi: How to Plan a Visit",
     excerpt: "Booking, timing and the rooms not to miss in Florence's greatest gallery.",
     authorSlug: "editorial-team", topicSlugs: ["art"], regionSlugs: ["tuscany"],
-    readingTimeMinutes: 7, publishedAt: "2026-09-01", updatedAt: "2026-09-19",
+    readingTimeMinutes: 7, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: img("1620138873680-1def5dfda055", "Visitors walking along a long gallery corridor lined with sculpture"),
   }),
   story({
@@ -1069,7 +1069,7 @@ const allArticles: Article[] = [
     title: "How Italian Fashion Found Its Stage",
     excerpt: "From a 1951 show in Florence to Milan's fashion weeks — a short history of Italian style.",
     authorSlug: "editorial-team", topicSlugs: ["fashion"], regionSlugs: ["tuscany", "lombardy"],
-    readingTimeMinutes: 6, publishedAt: "2026-07-24", updatedAt: "2026-08-27",
+    readingTimeMinutes: 6, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: img("1741946303170-1e693a9df38a", "Designers reviewing a dress backstage"),
   }),
   story({
@@ -1077,7 +1077,7 @@ const allArticles: Article[] = [
     title: "Venice Carnival: The Traditions Behind the Masks",
     excerpt: "Bauta, moretta and volto — what the masks mean and how the celebration works.",
     authorSlug: "editorial-team", topicSlugs: ["traditions", "festivals"], regionSlugs: ["veneto"],
-    readingTimeMinutes: 6, publishedAt: "2026-07-02", updatedAt: "2026-08-19",
+    readingTimeMinutes: 6, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: img("1573700398841-b5782bc7b516", "A person in an ornate Venetian carnival costume and mask"),
   }),
   story({
@@ -1085,7 +1085,7 @@ const allArticles: Article[] = [
     title: "Baroque Rome: Fountains, Piazzas and Rivals",
     excerpt: "How Bernini and Borromini reshaped Rome, and where to see their work.",
     authorSlug: "editorial-team", topicSlugs: ["architecture", "art"], regionSlugs: ["lazio"],
-    readingTimeMinutes: 7, publishedAt: "2026-06-19", updatedAt: "2026-08-14",
+    readingTimeMinutes: 7, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: img("1525874684015-58379d421a52", "The Trevi Fountain in Rome with its carved stone figures"),
   }),
 
@@ -1095,7 +1095,7 @@ const allArticles: Article[] = [
     title: "The Italian Artists Shaping Contemporary Culture",
     excerpt: "From Arte Povera to today's biennales — the movements and names to know.",
     authorSlug: "editorial-team", topicSlugs: ["art", "profiles"], regionSlugs: [],
-    readingTimeMinutes: 7, publishedAt: "2026-09-06", updatedAt: "2026-09-20",
+    readingTimeMinutes: 7, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: img("1731212553451-47a94407a769", "Visitors looking at a large painting in a gallery"),
   }),
   story({
@@ -1103,7 +1103,7 @@ const allArticles: Article[] = [
     title: "Italian Design and the People Behind It",
     excerpt: "Gio Ponti, Achille Castiglioni, Ettore Sottsass and the companies that turned ideas into icons.",
     authorSlug: "editorial-team", topicSlugs: ["design", "profiles"], regionSlugs: ["lombardy"],
-    readingTimeMinutes: 7, publishedAt: "2026-08-02", updatedAt: "2026-09-05",
+    readingTimeMinutes: 7, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: img("1640357960494-9242650846d3", "A black and white photograph of a minimal living room"),
   }),
   story({
@@ -1111,7 +1111,7 @@ const allArticles: Article[] = [
     title: "The Film-Makers Who Defined Italian Cinema",
     excerpt: "Rossellini, De Sica, Fellini and the post-war generation that changed film.",
     authorSlug: "editorial-team", topicSlugs: ["cinema", "profiles"], regionSlugs: ["lazio"],
-    readingTimeMinutes: 7, publishedAt: "2026-07-12", updatedAt: "2026-08-25",
+    readingTimeMinutes: 7, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: img("1600961018836-1861b848d505", "The façade of a historic theatre on an Italian street"),
   }),
 
@@ -1121,7 +1121,7 @@ const allArticles: Article[] = [
     title: "The Passeggiata: Italy's Evening Stroll",
     excerpt: "Why towns across Italy fill their main streets in the early evening — and how to join in.",
     authorSlug: "editorial-team", topicSlugs: ["daily-life", "traditions"], regionSlugs: [],
-    readingTimeMinutes: 4, publishedAt: "2026-08-29", updatedAt: "2026-09-09",
+    readingTimeMinutes: 4, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: img("1654670027962-bbfa198e02f7", "People walking along a street between tall buildings"),
   }),
   story({
@@ -1381,7 +1381,7 @@ const allArticles: Article[] = [
     title: "Gondola Rides in Venice: What to Know Before You Book",
     excerpt: "Fares, timing and the cheaper traghetto crossing most visitors miss.",
     authorSlug: "editorial-team", topicSlugs: ["boat-trips"], regionSlugs: ["veneto"],
-    readingTimeMinutes: 5, publishedAt: "2026-08-24", updatedAt: "2026-09-12",
+    readingTimeMinutes: 5, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: img("1574530638414-88578d1f73a2", "A gondola with passengers on a Venice canal"),
   }),
   story({
@@ -1389,7 +1389,7 @@ const allArticles: Article[] = [
     title: "Boat Trips Along the Amalfi Coast",
     excerpt: "Public ferries, group tours or a private boat — how to see the coast from the water.",
     authorSlug: "editorial-team", topicSlugs: ["boat-trips", "coast-and-islands"], regionSlugs: ["campania"],
-    readingTimeMinutes: 6, publishedAt: "2026-08-10", updatedAt: "2026-09-06",
+    readingTimeMinutes: 6, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: img("1612698093158-e07ac200d44e", "Colourful buildings on a cliffside above turquoise water on the Amalfi Coast"),
   }),
   story({
@@ -1397,7 +1397,7 @@ const allArticles: Article[] = [
     title: "Wine Tasting in Tuscany: Planning a Day in Chianti",
     excerpt: "Estates, villages and how to visit without anyone having to drive.",
     authorSlug: "editorial-team", topicSlugs: ["wine", "food-and-wine-tours"], regionSlugs: ["tuscany"],
-    readingTimeMinutes: 6, publishedAt: "2026-07-05", updatedAt: "2026-08-18",
+    readingTimeMinutes: 6, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: img("1658737980934-5868142b06a2", "A country road lined with cypress trees at sunset in Tuscany"),
   }),
 
@@ -1407,7 +1407,7 @@ const allArticles: Article[] = [
     title: "Opera at the Verona Arena",
     excerpt: "Seeing a performance in a Roman amphitheatre: tickets, seats and what to bring.",
     authorSlug: "editorial-team", topicSlugs: ["traditions"], regionSlugs: ["veneto"],
-    readingTimeMinutes: 5, publishedAt: "2026-08-17", updatedAt: "2026-09-07",
+    readingTimeMinutes: 5, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: img("1597261360942-48b0604ca7bc", "The Roman arena in Verona lit up at night"),
   }),
   story({
@@ -1415,7 +1415,7 @@ const allArticles: Article[] = [
     title: "A Year of Italian Festivals",
     excerpt: "Carnival, the Palio, Easter in Florence and autumn food fairs — Italy's calendar, season by season.",
     authorSlug: "editorial-team", topicSlugs: ["festivals", "traditions"], regionSlugs: ["veneto", "tuscany", "piedmont"],
-    readingTimeMinutes: 7, publishedAt: "2026-06-01", updatedAt: "2026-09-10",
+    readingTimeMinutes: 7, publishedAt: "2026-09-29", updatedAt: "2026-09-29",
     image: img("1696687021837-7babaf30debb", "People walking along a street strung with lights at night"),
   }),
   story({
