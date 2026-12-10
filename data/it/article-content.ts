@@ -20,10 +20,8 @@ import { mercatiAlimentariItaliani } from "@/data/content/it/mercati-alimentari-
 import { gelatoItaliano } from "@/data/content/it/gelato-italiano";
 import { aperitivoItaliano } from "@/data/content/it/aperitivo-italiano";
 import { ciboDiStradaItaliano } from "@/data/content/it/cibo-di-strada-italiano";
-import { colazioneItaliana } from "@/data/content/it/colazione-italiana";
 import { formaggiRegionaliItaliani } from "@/data/content/it/formaggi-regionali-italiani";
 import { formatiDiPastaItaliani } from "@/data/content/it/formati-di-pasta-italiani";
-import { galateoATavola } from "@/data/content/it/galateo-a-tavola";
 import { mercatiniDiNataleItalia } from "@/data/content/it/mercatini-di-natale-italia";
 import { italiaANovembre } from "@/data/content/it/italia-a-novembre";
 import { capodannoInItalia } from "@/data/content/it/capodanno-in-italia";
@@ -72,10 +70,8 @@ export const itArticleContent: Record<string, ArticleContent> = {
   "gelato-italiano": gelatoItaliano,
   "aperitivo-italiano": aperitivoItaliano,
   "cibo-di-strada-italiano": ciboDiStradaItaliano,
-  "colazione-italiana": colazioneItaliana,
   "formaggi-regionali-italiani": formaggiRegionaliItaliani,
   "formati-di-pasta-italiani": formatiDiPastaItaliani,
-  "galateo-a-tavola": galateoATavola,
   "mercatini-di-natale-italia": mercatiniDiNataleItalia,
   "italia-a-novembre": italiaANovembre,
   "capodanno-in-italia": capodannoInItalia,

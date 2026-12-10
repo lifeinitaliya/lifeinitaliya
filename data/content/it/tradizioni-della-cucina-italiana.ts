@@ -19,6 +19,7 @@ const ul = (...items: string[]): ContentBlock => ({ type: "list", items });
 const answer = (text: string): ContentBlock => ({ type: "answer", text });
 const tip = (text: string, title?: string): ContentBlock => ({ type: "callout", tone: "tip", title, text });
 const table = (headers: string[], rows: string[][], caption?: string): ContentBlock => ({ type: "table", headers, rows, caption });
+const important = (text: string, title?: string): ContentBlock => ({ type: "callout", tone: "important", title, text });
 
 const IMG = "/images/food/italian-food-traditions";
 const unsplash = (name: string, username: string): ImageCredit => ({
@@ -230,6 +231,19 @@ export const tradizioniDellaCucinaItaliana: ArticleContent = {
       "La sequenza completa è quella dei pranzi lunghi e delle occasioni speciali.",
     ),
     tip("Ordinare un primo e un contorno, oppure un antipasto da dividere e un secondo, è normalissimo. Scegli ciò che ti va.", "Una o due portate bastano"),
+
+    // ——— Coperto, servizio e conto (dal vecchio articolo sul galateo a tavola) ———
+    h2("Coperto, servizio, mancia e conto"),
+    p("È la parte del pasto fuori casa che genera più dubbi, perché le pratiche cambiano da regione a regione e da locale a locale, e perché la terminologia non è uniforme."),
+    h3("Il coperto"),
+    p("Il coperto è un addebito a persona che copre pane, tovagliato e apparecchiatura. **Non è una mancia**, e deve essere indicato sul menù o esposto all'ingresso. La normativa prevede che compaia nel conto fiscale come voce separata; il Lazio, con una delibera del 2006, ha introdotto l'obbligo di esposizione sul menù o all'ingresso, e altre regioni hanno discipline proprie. Se compare nel conto senza essere stato indicato da nessuna parte, si può legittimamente chiedere conto della voce."),
+    h3("Il servizio"),
+    p("Alcuni locali aggiungono una voce *servizio*, a volte in percentuale, oltre al coperto o al suo posto: anche questa va indicata chiaramente sul menù. *Servizio incluso* significa che è già compreso nei prezzi esposti e che non comparirà una voce aggiuntiva."),
+    important("Coperto e servizio indicati in menù sono addebiti concordati nel momento in cui si siede a tavola, non mance. La mancia, se si lascia, è un gesto separato e aggiuntivo."),
+    h3("La mancia"),
+    p("In Italia la mancia non fa parte della struttura retributiva del settore: chi lavora nella ristorazione ha un contratto collettivo e non dipende dalle mance per il proprio reddito. Lasciare qualcosa per un servizio davvero buono resta un gesto normale e apprezzato — arrotondare il conto, uno o due euro a persona, qualcosa in più nei casi migliori — ma non esiste né una percentuale standard né un obbligo."),
+    h3("Il conto"),
+    p("Il conto non arriva da solo: va chiesto. Lo **scontrino fiscale** è obbligatorio per legge e deve elencare le voci ordinate, il coperto se presente, l'eventuale servizio e il totale. Dal 2022 le attività sopra certe soglie di fatturato sono tenute ad accettare pagamenti elettronici (*POS obbligatorio*), ma l'applicazione è stata discontinua e nei locali piccoli o fuori città il contante resta spesso preferito: averne un po' con sé è pratico. Dividere il conto è comune, ma le trattorie piccole preferiscono spesso un pagamento unico — conviene chiederlo prima di ordinare."),
 
     // ——— 14 ———
     h2("La colazione"),

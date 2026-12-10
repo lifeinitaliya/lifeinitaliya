@@ -120,6 +120,20 @@ export const caffeItaliano: ArticleContent = {
       credit: unsplash("laura adai", "lauraadaiphoto"),
     },
 
+    // ——— La colazione regione per regione (dal vecchio articolo sulla colazione) ———
+    h2("La colazione al bar, regione per regione"),
+    p("Cappuccino e cornetto sono lo standard nazionale, ma il dolce del mattino cambia molto da una regione all'altra — e in diversi casi è proprio il motivo per cui conviene entrare in quel bar e non in quello accanto."),
+    h3("Sicilia — granita e brioche col tuppo"),
+    p("La colazione siciliana più caratteristica è quella estiva: **granita e brioche col tuppo**. La granita è un semifreddo granuloso di acqua, zucchero e un aroma — caffè, mandorla, pistacchio, fragola, agrumi, gelso — e si mangia al mattino con una brioche morbida a cupola, con la caratteristica pallina di pasta sopra (il *tuppo*), che serve a raccogliere la granita. A Catania, Messina e Palermo è un classico del banco da bar nei mesi caldi. La brioche siciliana non ha niente a che vedere con quella francese: è grande, soffice, fatta con le uova e spesso profumata di vaniglia o acqua di fiori d'arancio. Sul resto della tavola isolana, vedi le [tradizioni della cucina siciliana](/it/cibo/tradizioni-della-cucina-siciliana)."),
+    h3("Napoli — sfogliatella, graffa e babà"),
+    p("Napoli rivendica, non senza ragione, la paternità dell'espresso come lo intendiamo oggi: forte, preparato in fretta, bevuto in piedi al bancone. Al banco del mattino, accanto a espresso e cappuccino, si trovano la **sfogliatella** — nella versione *riccia*, dal guscio croccante e sfogliato, o *frolla*, con la pasta frolla — la **graffa**, una ciambella fritta con l'impasto di patata passata nello zucchero, e il **babà**, che però è più da pomeriggio. La sfogliatella riccia appena sfornata, croccante fuori e con la ricotta dolce leggermente granulosa dentro, non ha eguali fuori dalla Campania."),
+    h3("Roma — il maritozzo"),
+    p("La colazione romana segue il formato nazionale, con una specialità propria: il **maritozzo**, un panino dolce lievitato tagliato e riempito di panna montata in abbondanza. Si mangia a colazione o come merenda. Nato a Roma, oggi si trova in molte città italiane, ma resta un dolce della capitale."),
+    h3("Toscana — la schiacciata"),
+    p("In Toscana lo schema è quello nazionale, con una variante salata: la **schiacciata**, il pane piatto con olio d'oliva e sale, che compare talvolta a colazione — semplice, o nella versione autunnale con l'uva nell'impasto. È più leggera del cornetto e molto meno dolce."),
+    h3("Nord Italia — brioche o cornetto"),
+    p("In Lombardia e nelle città del nord il banco del mattino può proporre una **brioche** più vicina al croissant francese — più burrosa e sfogliata — accanto al cornetto più morbido del centro-sud. La stessa parola, al banco, indica cose diverse a Milano e a Palermo. Nel nord-est, tra Veneto e Friuli, la colazione sfuma nella cultura del bar in generale: lo stesso locale serve caffè alle otto e un bicchiere di prosecco alle dieci, e il confine tra colazione e metà mattina è meno netto."),
+
     // ——— 6 ———
     h2("Il caffè nell'arco della giornata"),
     p("Non c'è un orario fisso, ma una giornata tipo, in molte città, va più o meno così:"),

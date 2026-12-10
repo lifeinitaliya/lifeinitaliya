@@ -46,6 +46,23 @@ const nextConfig: NextConfig = {
         destination: "/cities/milan-beyond-the-duomo",
         statusCode: 301,
       },
+      // Italian food-section consolidation. These two pages were written for
+      // foreign visitors and read oddly in Italian ("how to order breakfast",
+      // "useful restaurant phrases"), and they split ranking signals with the
+      // pages they overlapped. Their distinctive content was merged into the
+      // targets below, so these URLs redirect rather than 404. The English
+      // originals are unchanged; they simply no longer have an Italian
+      // hreflang alternate.
+      {
+        source: "/it/cibo/colazione-italiana",
+        destination: "/it/cibo/caffe-italiano",
+        statusCode: 301,
+      },
+      {
+        source: "/it/cibo/galateo-a-tavola",
+        destination: "/it/cibo/tradizioni-della-cucina-italiana",
+        statusCode: 301,
+      },
     ];
   },
   experimental: {

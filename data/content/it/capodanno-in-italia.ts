@@ -133,7 +133,7 @@ export const capodannoInItalia: ArticleContent = {
       "**Leggete le condizioni di cancellazione** — molti ristoranti richiedono una caparra non rimborsabile e hanno politiche di cancellazione rigide per il Capodanno",
       "**Gli hotel organizzano i propri cenoni** — può essere una soluzione pratica se volete combinare alloggio e cena in un'unica prenotazione",
     ),
-    p("Per capire come funziona la ristorazione in Italia, la [guida al galateo a tavola](/it/cibo/galateo-a-tavola) e la [guida alle tradizioni della cucina italiana](/it/cibo/tradizioni-della-cucina-italiana) coprono le norme che valgono tutto l'anno."),
+    p("Per capire come funziona la ristorazione in Italia, la [guida alle tradizioni della cucina italiana](/it/cibo/tradizioni-della-cucina-italiana) copre le norme che valgono tutto l'anno, dal coperto al conto."),
 
     h2("Meteo e cosa mettere in valigia"),
     p("Il 31 dicembre è pieno inverno in Italia. Le condizioni variano molto per regione e per anno; i dati climatici sono una guida alle condizioni tipiche, non una previsione per il 2026."),
