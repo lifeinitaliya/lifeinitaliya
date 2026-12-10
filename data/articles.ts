@@ -1432,7 +1432,7 @@ const allArticles: Article[] = [
     regionSlugs: ["trentino-alto-adige", "aosta-valley", "lombardy", "veneto", "tuscany", "lazio"],
     readingTimeMinutes: 16,
     publishedAt: "2026-10-13",
-    updatedAt: "2026-10-13",
+    updatedAt: "2026-12-10",
     image: {
       src: "/images/events/christmas-markets-italy/christmas-market-village-square.webp",
       alt: "A festive village square with snow-covered buildings and people browsing Christmas market stalls at dusk",

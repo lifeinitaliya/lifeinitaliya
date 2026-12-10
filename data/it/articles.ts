@@ -951,7 +951,7 @@ export const itArticles: Article[] = [
     regionSlugs: ["trentino-alto-adige", "aosta-valley", "lombardy", "veneto", "tuscany", "lazio"],
     readingTimeMinutes: 16,
     publishedAt: "2026-10-13",
-    updatedAt: "2026-10-13",
+    updatedAt: "2026-12-10",
     image: {
       src: "/images/events/christmas-markets-italy/christmas-market-village-square.webp",
       alt: "Una piazza festiva con edifici innevati e visitatori che sfogliano le bancarelle di un mercatino di Natale al tramonto",

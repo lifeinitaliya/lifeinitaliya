@@ -15,7 +15,7 @@ const IMG = "/images/events/christmas-markets-italy";
 export const mercatiniDiNataleItalia: ArticleContent = {
   body: [
     h2("Mercatini di Natale in Italia 2026: dove andare e quando"),
-    answer("**La stagione dei mercatini di Natale in Italia va da metà novembre all'Epifania del 6 gennaio.** I mercatini dell'Alto Adige — Bolzano, Merano, Bressanone e Trento — aprono prima degli altri e rimangono aperti più a lungo. Il mercatino di Piazza Duomo a Milano e quello di Piazza Navona a Roma sono confermati per il periodo 1 dicembre 2026–6 gennaio 2027. Al momento della stesura di questo articolo (ottobre 2026), Verona e Firenze non avevano ancora pubblicato le date ufficiali 2026."),
+    answer("**La stagione dei mercatini di Natale in Italia va da metà novembre all'Epifania del 6 gennaio.** I mercatini dell'Alto Adige e del Trentino — Bolzano, Merano, Bressanone, Trento — insieme a quelli di Aosta, Milano e Roma restano aperti fino al **6 gennaio 2027**. I due che chiudono prima sono **Firenze (20 dicembre 2026)** e **Verona (27 dicembre 2026)**: chi programma un viaggio tra Natale e l'Epifania deve puntare sull'arco alpino, su Milano o su Roma. Tutte le date 2026 dei nove mercatini trattati qui sono ora confermate dagli organizzatori o dagli enti comunali."),
     {
       type: "facts",
       title: "I mercatini di Natale 2026 in sintesi",
@@ -24,9 +24,12 @@ export const mercatiniDiNataleItalia: ArticleContent = {
         { label: "Ultima chiusura", value: "6 gennaio 2027 (Epifania) per tutti i mercatini alpini, Milano e Roma" },
         { label: "Mercatini alpini", value: "Bolzano, Merano, Bressanone, Trento, Aosta: atmosfera mitteleuropea, aperti fino al 6 gennaio" },
         { label: "Mercatini di città", value: "Milano, Verona, Firenze, Roma: collocazione in piazze storiche, carattere italiano" },
-        { label: "Quando andare", value: "Nei giorni feriali delle prime due settimane di dicembre, per evitare la folla del weekend" },
+        { label: "Prime chiusure", value: "Firenze 20 dicembre 2026, Verona 27 dicembre 2026" },
+        { label: "Quando andare", value: "In settimana anziché nel weekend; la sera per le luci, la mattina per fare acquisti con calma" },
       ],
     },
+    note("Al 10 dicembre 2026 tutti e nove i mercatini trattati in questa guida sono aperti. Le prime chiusure sono vicine: **Firenze il 20 dicembre** e **Verona il 27 dicembre**. Bolzano, Merano, Bressanone, Trento, Aosta, Milano e Roma proseguono fino al **6 gennaio 2027**; Bolzano, Merano e Bressanone restano chiusi il 25 dicembre.", "Situazione al 10 dicembre 2026"),
+
     {
       type: "jumpLinks",
       label: "Vai a",
@@ -48,7 +51,7 @@ export const mercatiniDiNataleItalia: ArticleContent = {
     image("alpine-village-snowy-street", "Una strada innevata in un paese alpino di montagna, con edifici tradizionali in pietra e legno", true),
 
     h2("Date 2026 in sintesi"),
-    note("**Una nota sulle date.** Le date indicate come *Confermate* provengono dall'organizzatore dell'evento o da un ente istituzionale. Le date *Non ancora confermate* sono stime basate sulle edizioni precedenti e vanno trattate come provvisorie. Verificate sempre sul sito ufficiale dell'organizzatore prima di prenotare trasporti e alloggio."),
+    note("**Una nota sulle date.** Tutte le date in tabella provengono dall'organizzatore dell'evento o da un ente istituzionale, e sono state verificate a dicembre 2026. Gli orari di apertura cambiano nei giorni di festa — 24, 25, 26 e 31 dicembre e 6 gennaio — quindi conviene comunque un controllo sul sito ufficiale prima di mettersi in viaggio."),
     table(
       ["Mercatino", "Città", "Date 2026", "Stato"],
       [
@@ -58,11 +61,11 @@ export const mercatiniDiNataleItalia: ArticleContent = {
         ["Christkindlmarkt", "Bolzano", "27 nov 2026 – 6 gen 2027", "Confermato"],
         ["Mercatino di Natale", "Bressanone", "27 nov 2026 – 6 gen 2027", "Confermato"],
         ["Mercatino in Duomo", "Milano", "1 dic 2026 – 6 gen 2027", "Confermato"],
-        ["Natale a Verona", "Verona", "Stima: fine nov–fine dic 2026", "Non ancora confermato"],
-        ["Weihnachtsmarkt", "Firenze", "Stima: metà nov–metà dic 2026", "Non ancora confermato"],
+        ["Natale a Verona", "Verona", "21 nov – 27 dic 2026", "Confermato"],
+        ["Weihnachtsmarkt", "Firenze", "14 nov – 20 dic 2026", "Confermato"],
         ["Befana e Natale in Piazza Navona", "Roma", "1 dic 2026 – 6 gen 2027", "Confermato"],
       ],
-      "Date dei mercatini di Natale 2026 in Italia. Le stime sono basate sulle edizioni precedenti; verificate sul sito ufficiale prima di prenotare."
+      "Date dei mercatini di Natale 2026 in Italia, tutte confermate dagli organizzatori o dagli enti comunali. Gli orari nei giorni di festa cambiano: verificate sul sito ufficiale prima di partire."
     ),
 
     h2("I mercatini alpini"),
@@ -70,7 +73,7 @@ export const mercatiniDiNataleItalia: ArticleContent = {
     image("market-stall-warm-lights", "Una casetta del mercatino con luci calde color ambra, struttura in legno e decorazioni natalizie", true),
 
     h3("Trento — Mercatino di Natale"),
-    p("Il mercatino di Trento è confermato per il **20 novembre 2026–6 gennaio 2027**. Le casette si distribuiscono tra Piazza Fiera, Piazza Cesare Battisti e le strade circostanti; dalla Piazza Duomo si guarda un distesa di casette illuminate fino alla Fontana del Nettuno e al Duomo cinquecentesco che fa da sfondo. Il mercatino di Trento ha un carattere italiano-alpino: si parla italiano (non tedesco), ma il vin brulé, i giocattoli in legno e le decorazioni artigianali sono gli stessi che si trovano quaranta chilometri più a nord a Bolzano. Le date sono state confermate dal sito Visit Trento e dall'APT Trento."),
+    p("Il mercatino di Trento è confermato per il **20 novembre 2026–6 gennaio 2027**. L'edizione 2026 conta circa 75 casette distribuite su due piazze, **Piazza Fiera e Piazza Mostra**, con orario 10:00–20:00 (area gastronomica fino alle 21:00 il venerdì e il sabato). Il 24 e il 31 dicembre la chiusura è anticipata alle 18:00, mentre il giorno di Natale l'apertura è pomeridiana, dalle 16:00 alle 20:00. Il mercatino di Trento ha un carattere italiano-alpino: si parla italiano (non tedesco), ma il vin brulé, i giocattoli in legno e le decorazioni artigianali sono gli stessi che si trovano quaranta chilometri più a nord a Bolzano. Le date sono state confermate dal sito Visit Trento e dall'APT Trento."),
     tip("Trento è collegata da treni regionali frequenti a Verona (circa 60–70 minuti) e a Bolzano (circa 30 minuti), il che permette di combinare più mercatini in una sola giornata senza difficoltà."),
 
     h3("Aosta — Marché Vert Noël"),
@@ -97,14 +100,15 @@ export const mercatiniDiNataleItalia: ArticleContent = {
     p("Parallelamente al mercatino di Piazza Duomo, l'**Oh Bej! Oh Bej!** si svolge al Castello Sforzesco nei giorni **7–8 dicembre 2026**. Questa è una delle fiere natalizie più antiche di Milano, risalente al Cinquecento, con centinaia di bancarelle di antiquariato, oggettistica e cibo di strada. Cade nella festa di Sant'Ambrogio (7 dicembre), patrono della città. Per una guida più ampia a Milano, vedi l'[articolo su Milano](/it/citta/milano-oltre-il-duomo)."),
 
     h3("Verona — Natale a Verona"),
-    p("Verona ha ospitato eventi natalizi in Piazza dei Signori e, nel 2025, in Piazza Bra. L'organizzatore — un consorzio che include Confcommercio e Confesercenti veronesi — allestisce solitamente il mercatino nel periodo dell'Avvento, grosso modo dalla fine di novembre alla fine di dicembre."),
-    note("**Date 2026 non ancora confermate.** All'ottobre 2026, l'organizzatore del mercatino di Verona non aveva ancora pubblicato il programma ufficiale. Le date stimate (fine novembre–fine dicembre) si basano sull'edizione 2025. Controllate nataleinpiazza.it o il sito del Comune di Verona prima di prenotare. Per pianificare una visita a Verona, vedi la [guida a Verona](/it/citta/verona-per-la-prima-volta)."),
+    p("Il mercatino di Verona è confermato dal Comune per il **21 novembre–27 dicembre 2026**: è la 18ª edizione, allestita in **Piazza Bra, Piazza dei Signori e Piazza Sacco e Vanzetti**. L'inaugurazione si è tenuta sabato 21 novembre alle 17:00 in Piazza Bra. In Piazza dei Signori, sotto la statua di Dante, si trova il Villaggio di Natale Flover, in programma dal 27 novembre."),
+    p("Gli orari pubblicati dal Comune sono 10:00–21:00 dalla domenica al giovedì e 10:00–23:00 il venerdì e il sabato. Nei giorni di festa cambiano: 24 dicembre 10:00–17:00, 25 dicembre 16:00–23:00, 26 dicembre 10:00–23:00 e 27 dicembre — giorno di chiusura — 10:00–18:00."),
+    note("**Verona chiude il 27 dicembre**, dieci giorni prima dei mercatini alpini. Chi vuole unire Verona a Bolzano o Trento nella settimana tra Natale e l'Epifania deve tenerne conto: dal 28 dicembre a Verona il mercatino non c'è più, mentre l'arco alpino, Milano e Roma proseguono fino al 6 gennaio. Per pianificare una visita, vedi la [guida a Verona](/it/citta/verona-per-la-prima-volta)."),
 
     image("florence-cathedral-piazza", "Visitatori in movimento davanti alla facciata gotica del Duomo di Firenze, Santa Maria del Fiore", true),
 
     h3("Firenze — Weihnachtsmarkt in Piazza Santa Croce"),
-    p("Il mercatino principale di Firenze è un *Weihnachtsmarkt* (letteralmente «mercato di Natale» in tedesco) in Piazza Santa Croce, la grande piazza davanti alla basilica gotica di Santa Croce. Una cinquantina di casette in legno propongono artigianato, prodotti tipici e bevande di tradizione centroeuropea. Una fonte turistica fiorentina indica come date stimate il **14 novembre–20 dicembre 2026**, ma l'organizzatore non le ha ancora confermate ufficialmente."),
-    note("**Date 2026 non ancora confermate.** Al momento della stesura (ottobre 2026) il programma ufficiale del Weihnachtsmarkt fiorentino 2026 non era stato pubblicato. Le date riportate sono stime. Verificate su feelflorence.it prima di prenotare. Per pianificare la visita a Firenze, vedi la [guida a Firenze](/it/citta/firenze-per-la-prima-volta)."),
+    p("Il mercatino principale di Firenze è un *Weihnachtsmarkt* (letteralmente «mercato di Natale» in tedesco) in Piazza Santa Croce, la grande piazza davanti alla basilica gotica di Santa Croce. Una cinquantina di casette in legno propongono artigianato, prodotti tipici e bevande di tradizione centroeuropea. Le date 2026 sono confermate: **14 novembre–20 dicembre 2026**, con orario 10:00–22:00 dal lunedì al giovedì e 10:00–23:00 dal venerdì alla domenica. L'ingresso è gratuito."),
+    note("**Firenze è il primo a chiudere: 20 dicembre 2026.** È l'unico dei nove mercatini di questa guida che finisce prima di Natale, quindi non è un'opzione per chi viaggia durante le feste o intorno all'Epifania. Nello stesso periodo l'associazione Le Curandaie organizza mercatini in Piazza Santa Croce e in Piazza delle Cure. Per pianificare la visita, vedi la [guida a Firenze](/it/citta/firenze-per-la-prima-volta)."),
 
     image("rome-st-peters-dusk", "La Basilica di San Pietro illuminata al crepuscolo con visitatori radunati nella piazza antistante", true),
 
@@ -144,7 +148,8 @@ export const mercatiniDiNataleItalia: ArticleContent = {
     image("night-market-crowd", "Una folla di visitatori a un mercatino natalizio notturno con le bancarelle illuminate", true),
 
     h3("Quando andare"),
-    p("I mercatini alpini sono più affollati nei weekend di dicembre, specialmente il secondo e il terzo. Se avete flessibilità, arrivate in settimana e scegliete le prime due settimane dopo l'apertura — l'atmosfera c'è ugualmente ma la folla è gestibile. La sera (dopo le 17:00) offre la luce più bella grazie alle illuminazioni, ma è anche il momento di maggiore afflusso; la mattina in settimana è più rilassata per lo shopping."),
+    p("I mercatini alpini sono più affollati nei weekend di dicembre, specialmente il secondo e il terzo. Il giorno della settimana conta più del periodo: un martedì a metà dicembre è molto più vivibile di un sabato di fine novembre. La sera (dopo le 17:00) offre la luce più bella grazie alle illuminazioni, ma è anche il momento di maggiore afflusso; la mattina in settimana è più rilassata per lo shopping."),
+    p("La settimana tra Natale e l'Epifania è una finestra spesso sottovalutata: Firenze e Verona hanno già chiuso, ma i mercatini alpini, Milano e Roma sono ancora aperti e molti visitatori stranieri sono già rientrati. È anche il periodo in cui la Befana entra nel vivo, soprattutto a Roma."),
     p("I mercatini cittadini sono più affollati nei weekend per tutto dicembre. A Roma, anche i giorni immediatamente prima dell'Epifania (3–6 gennaio) sono molto frequentati, quando la fiera di Piazza Navona entra nel vivo."),
 
     h3("Come arrivare in treno"),
@@ -161,7 +166,7 @@ export const mercatiniDiNataleItalia: ArticleContent = {
   faqs: [
     {
       question: "Quando aprono i mercatini di Natale in Italia nel 2026?",
-      answer: "Le prime aperture confermate nel 2026 sono Trento (20 novembre) e Aosta (21 novembre). Merano apre il 26 novembre, Bolzano e Bressanone il 27 novembre. Il mercatino di Piazza Duomo a Milano e la fiera di Piazza Navona a Roma aprono il 1° dicembre. Verona e Firenze non avevano ancora pubblicato le date ufficiali 2026 all'ottobre 2026: verificate sui siti degli organizzatori prima di prenotare.",
+      answer: "Il primo ad aprire nel 2026 è stato Firenze, il 14 novembre. Seguono Trento (20 novembre), Aosta e Verona (21 novembre), Merano (26 novembre), Bolzano e Bressanone (27 novembre). Il mercatino di Piazza Duomo a Milano e la fiera di Piazza Navona a Roma hanno aperto il 1° dicembre. Tutte queste date sono confermate dagli organizzatori o dagli enti comunali.",
     },
     {
       question: "Qual è il mercatino di Natale più famoso d'Italia?",
@@ -169,7 +174,7 @@ export const mercatiniDiNataleItalia: ArticleContent = {
     },
     {
       question: "I mercatini di Natale italiani restano aperti fino a gennaio?",
-      answer: "I mercatini alpini — Bolzano, Merano, Bressanone, Trento e Aosta — chiudono tutti il 6 gennaio 2027, l'Epifania, che in Italia è ancora una data di regalo tradizionale (la Befana). I mercatini cittadini tendono a chiudere prima: Verona e Firenze di solito entro la fine di dicembre. Milano e Roma arrivano entrambi al 6 gennaio.",
+      answer: "I mercatini alpini — Bolzano, Merano, Bressanone, Trento e Aosta — chiudono tutti il 6 gennaio 2027, l'Epifania, che in Italia è ancora una data di regalo tradizionale (la Befana). Anche Milano e Roma arrivano al 6 gennaio. Due mercatini cittadini chiudono prima: Firenze il 20 dicembre 2026 e Verona il 27 dicembre 2026. Per un viaggio tra Natale e l'Epifania restano quindi l'arco alpino, Milano e Roma.",
     },
     {
       question: "L'ingresso ai mercatini di Natale è a pagamento?",
@@ -242,14 +247,19 @@ export const mercatiniDiNataleItalia: ArticleContent = {
       note: "Avviso pubblico ufficiale del Comune di Milano che conferma l'edizione 1 dic 2026–6 gen 2027",
     },
     {
-      label: "Natale a Verona — nataleinpiazza.it",
-      url: "https://www.nataleinpiazza.it/",
-      note: "Sito dell'organizzatore; date 2026 non ancora pubblicate all'ottobre 2026",
+      label: "Mercatini di Natale 2026 — Comune di Verona",
+      url: "https://www.comune.verona.it/Vivere-il-comune/Eventi/Mercatini-di-Natale-2026",
+      note: "Pagina ufficiale del Comune; 18ª edizione confermata 21 nov – 27 dic 2026, con orari",
     },
     {
       label: "Weihnachtsmarkt di Firenze — feelflorence.it",
       url: "https://www.feelflorence.it/en/events/christmas-market-piazza-santa-croce",
-      note: "Scheda turistica; date 2026 stimate, non ancora confermate ufficialmente",
+      note: "Portale turistico ufficiale del Comune di Firenze; confermato 14 nov – 20 dic 2026, con orari",
+    },
+    {
+      label: "Natale a Verona — nataleinpiazza.it",
+      url: "https://www.nataleinpiazza.it/",
+      note: "Sito dell'organizzatore; orari di apertura, comprese le variazioni dei giorni di festa",
     },
   ],
 };

@@ -15,7 +15,7 @@ const IMG = "/images/events/christmas-markets-italy";
 export const christmasMarketsItaly: ArticleContent = {
   body: [
     h2("Christmas markets in Italy: where to go in 2026"),
-    answer("**Italy's Christmas market season runs from mid-November through Epiphany on 6 January.** The South Tyrol markets in Bolzano, Merano, Bressanone and Trento open earliest and run the longest. Milan's Piazza Duomo market and Rome's Piazza Navona fair are confirmed for 1 December 2026 to 6 January 2027. As of October 2026, Verona and Florence had not published official 2026 dates — these should be treated as estimated until the organisers confirm."),
+    answer("**Italy's Christmas market season runs from mid-November through Epiphany on 6 January.** The South Tyrol and Trentino markets — Bolzano, Merano, Bressanone, Trento — along with Aosta, Milan and Rome all run to **6 January 2027**. Two city markets close earlier: **Florence on 20 December 2026** and **Verona on 27 December 2026**, so a trip between Christmas and Epiphany means the Alpine arc, Milan or Rome. All 2026 dates for the nine markets covered here are now confirmed by organisers or municipal authorities."),
     {
       type: "facts",
       title: "Italian Christmas markets at a glance",
@@ -48,7 +48,7 @@ export const christmasMarketsItaly: ArticleContent = {
     image("alpine-village-snowy-street", "A snow-covered street in an Alpine mountain village lined with traditional stone and timber buildings", true),
 
     h2("2026 dates at a glance"),
-    note("**About these dates.** *Confirmed* means the event organiser or a municipal authority published the specific 2026 dates. *Not yet confirmed* means they had not done so as of October 2026 — the dates shown are estimates based on previous editions and should be treated as provisional. Always check with the official organiser before booking accommodation around a specific market."),
+    note("**About these dates.** Every date in the table comes from the event organiser or a municipal authority and was verified in December 2026. Opening hours change on 24, 25, 26 and 31 December and on 6 January, so it is still worth a check on the official site before travelling."),
     table(
       ["Market", "City", "2026 dates", "Status"],
       [
@@ -58,11 +58,11 @@ export const christmasMarketsItaly: ArticleContent = {
         ["Christkindlmarkt", "Bolzano", "27 Nov 2026 – 6 Jan 2027", "Confirmed"],
         ["Mercatino di Natale", "Bressanone", "27 Nov 2026 – 6 Jan 2027", "Confirmed"],
         ["Mercatino in Duomo", "Milan", "1 Dec 2026 – 6 Jan 2027", "Confirmed"],
-        ["Natale a Verona", "Verona", "Est. late Nov – late Dec 2026", "Not yet confirmed"],
-        ["Weihnachtsmarkt", "Florence", "Est. mid-Nov – mid-Dec 2026", "Not yet confirmed"],
+        ["Natale a Verona", "Verona", "21 Nov – 27 Dec 2026", "Confirmed"],
+        ["Weihnachtsmarkt", "Florence", "14 Nov – 20 Dec 2026", "Confirmed"],
         ["Befana e Natale in Piazza Navona", "Rome", "1 Dec 2026 – 6 Jan 2027", "Confirmed"],
       ],
-      "2026 Italian Christmas market dates. Estimated dates are based on previous years; verify with the official organiser before booking."
+      "2026 Italian Christmas market dates, all confirmed by organisers or municipal authorities. Holiday opening hours vary; check the official site before travelling."
     ),
 
     h2("The Alpine markets"),
@@ -97,14 +97,15 @@ export const christmasMarketsItaly: ArticleContent = {
     p("Alongside the Piazza Duomo market, Milan's *Oh Bej! Oh Bej!* fair takes place **7–8 December 2026** at Castello Sforzesco. This is one of Milan's oldest festive fairs, dating to the 16th century, with hundreds of stalls of antiques, gifts, and street food. It coincides with the feast of Sant'Ambrogio (7 December), Milan's patron saint. For a wider view of the city, see the [Milan guide](/cities/milan-beyond-the-duomo)."),
 
     h3("Verona — Natale a Verona"),
-    p("Verona has hosted Christmas market events in Piazza dei Signori and, in 2025, in Piazza Bra. The organiser — a consortium including the local *Confcommercio* and *Confesercenti* trade associations — typically runs the market across the Advent period, broadly from late November to late December."),
-    note("**2026 dates not yet confirmed.** As of October 2026, the Verona Christmas market organiser had not published the official 2026 programme. The estimate of late November to late December is based on the 2025 edition. Check nataleinpiazza.it or the Comune di Verona website for the confirmed announcement before booking. For other Verona planning, see the [Verona guide](/cities/verona-first-visit)."),
+    p("Verona's market is confirmed by the Comune for **21 November – 27 December 2026**. This is the 18th edition, spread across **Piazza Bra, Piazza dei Signori and Piazza Sacco e Vanzetti**, and it opened on Saturday 21 November at 17:00 in Piazza Bra. In Piazza dei Signori, beneath the statue of Dante, the Flover Christmas Village runs from 27 November."),
+    p("Published hours are 10:00–21:00 Sunday to Thursday and 10:00–23:00 on Friday and Saturday, with holiday variations: 24 December 10:00–17:00, 25 December 16:00–23:00, 26 December 10:00–23:00, and 10:00–18:00 on 27 December, the closing day."),
+    note("**Verona closes on 27 December**, ten days before the Alpine markets. If you want to combine Verona with Bolzano or Trento in the week between Christmas and Epiphany, note that Verona's market is gone from 28 December, while the Alpine arc, Milan and Rome continue to 6 January. For other Verona planning, see the [Verona guide](/cities/verona-first-visit)."),
 
     image("florence-cathedral-piazza", "Visitors in motion in front of the ornate Gothic facade of Florence's Cathedral of Santa Maria del Fiore", true),
 
     h3("Florence — Weihnachtsmarkt in Piazza Santa Croce"),
-    p("Florence's main Christmas market is a German-style *Weihnachtsmarkt* in Piazza Santa Croce — the large square in front of the Gothic Basilica di Santa Croce. Around 50 wooden stalls sell Central European crafts, foods, and drinks. One Florence tourism source listed **14 November – 20 December 2026** as expected dates, but this has not been confirmed by the organiser."),
-    note("**2026 dates not yet confirmed.** No official dates for the 2026 Florence Weihnachtsmarkt had been published as of October 2026. The estimate is based on previous years. Check feelflorence.it for the confirmed schedule before booking. For general Florence planning, see the [Florence guide](/cities/florence-for-first-timers)."),
+    p("Florence's main Christmas market is a German-style *Weihnachtsmarkt* in Piazza Santa Croce — the large square in front of the Gothic Basilica di Santa Croce. Around 50 wooden stalls sell Central European crafts, foods, and drinks. The 2026 dates are confirmed: **14 November – 20 December 2026**, open 10:00–22:00 Monday to Thursday and 10:00–23:00 Friday to Sunday. Entry is free."),
+    note("**Florence closes first, on 20 December 2026.** It is the only one of the nine markets here that ends before Christmas, so it is not an option for anyone travelling over the holidays or around Epiphany. For general Florence planning, see the [Florence guide](/cities/florence-for-first-timers)."),
 
     image("rome-st-peters-dusk", "St Peter's Basilica illuminated at dusk with visitors gathered in the square in front", true),
 
@@ -161,7 +162,7 @@ export const christmasMarketsItaly: ArticleContent = {
   faqs: [
     {
       question: "When do Italy's Christmas markets open in 2026?",
-      answer: "The earliest confirmed openings in 2026 are Trento (20 November) and Aosta (21 November). Merano opens 26 November, and Bolzano and Bressanone on 27 November. Milan's Piazza Duomo market and Rome's Piazza Navona fair open 1 December. Verona and Florence had not yet published official 2026 dates as of October 2026 — check the official organisers' websites before booking.",
+      answer: "Florence opened first in 2026, on 14 November, followed by Trento (20 November), Aosta and Verona (21 November), Merano (26 November), and Bolzano and Bressanone (27 November). Milan's Piazza Duomo market and Rome's Piazza Navona fair opened on 1 December. All of these dates are confirmed by organisers or municipal authorities.",
     },
     {
       question: "Which Italian Christmas market is the oldest and most famous?",
@@ -242,14 +243,14 @@ export const christmasMarketsItaly: ArticleContent = {
       note: "Official Comune di Milano public notice confirming the 1 Dec 2026 – 6 Jan 2027 edition",
     },
     {
-      label: "Verona Christmas Market — nataleinpiazza.it",
-      url: "https://www.nataleinpiazza.it/",
-      note: "Official organiser website; 2026 dates not yet published as of October 2026",
+      label: "Christmas Markets 2026 — Comune di Verona",
+      url: "https://www.comune.verona.it/Vivere-il-comune/Eventi/Mercatini-di-Natale-2026",
+      note: "Official municipal page; 18th edition confirmed 21 Nov – 27 Dec 2026, with hours",
     },
     {
       label: "Florence Weihnachtsmarkt — feelflorence.it",
       url: "https://www.feelflorence.it/en/events/christmas-market-piazza-santa-croce",
-      note: "Florence tourism event listing; 2026 dates estimated, not yet officially confirmed",
+      note: "Official Comune di Firenze tourism portal; confirmed 14 Nov – 20 Dec 2026, with hours",
     },
   ],
 };
